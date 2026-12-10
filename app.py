@@ -1,4 +1,5 @@
- 
+import joblib
+
 import streamlit as st
 import pandas as pd
 
@@ -141,3 +142,12 @@ st.caption(
     "Urban Mobility Demand Intelligence | "
     "Machine Learning Portfolio Project"
 )
+
+
+# Load trained demand prediction model
+try:
+    model = joblib.load("bike_demand_model.joblib")
+    st.success("Demand prediction model loaded successfully!")
+except Exception as e:
+    st.error(f"Unable to load prediction model: {e}")
+    st.stop()
