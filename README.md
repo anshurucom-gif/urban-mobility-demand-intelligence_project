@@ -147,6 +147,9 @@ urban-mobility-demand-intelligence_project/
 ├── app.py
 ├── bike_sharing_clean.csv
 ├── bike_demand_model.joblib
+├── Project overview.png
+├── Prediction dashboard.png
+├── prediction results.png
 ├── requirements.txt
 └── README.md
 ~~~
