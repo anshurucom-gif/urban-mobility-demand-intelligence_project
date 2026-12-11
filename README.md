@@ -234,3 +234,35 @@ The end-to-end workflow, model evaluation, and deployed dashboard have been comp
 
 ![Example hourly bike rental prediction](prediction%20results.png)
 
+## 13. End-to-End Project Workflow
+
+The workflow below summarizes the progression from the original hourly dataset to model evaluation and the deployed dashboard.
+
+```mermaid
+flowchart TD
+    A["UCI Bike Sharing Hourly Dataset"] --> B["Data Quality Checks and Cleaning"]
+    B --> C["Exploratory Data Analysis"]
+    C --> D["Feature Engineering"]
+    D --> E["Chronological Train-Test Split"]
+    E --> F["Preprocessing Pipeline<br/>One-Hot Encoding + Scaling"]
+    F --> G["Model Development"]
+
+    G --> H["Regression Models"]
+    G --> I["Classification Models"]
+
+    H --> J["Random Forest Regressor Tuning"]
+    I --> K["Demand Classes<br/>Low / Medium / High"]
+    K --> L["Classification Evaluation<br/>Accuracy, Precision, Recall, F1"]
+
+    G --> M["Dimensionality Reduction Experiments<br/>PCA and LDA"]
+    J --> N["Regression Evaluation<br/>MAE, RMSE, R²"]
+    L --> O["Compare Model Performance"]
+    M --> O
+    N --> O
+
+    J --> P["Save Trained Regression Pipeline"]
+    P --> Q["Streamlit Dashboard"]
+    Q --> R["Interactive Hourly Demand Prediction"]
+    Q --> S["Exploratory Dashboard Visualizations"]
+```
+
