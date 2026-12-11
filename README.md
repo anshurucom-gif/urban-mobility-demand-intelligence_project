@@ -219,3 +219,18 @@ The app expects bike_sharing_clean.csv and bike_demand_model.joblib in the repos
 ## Project Status
 
 The end-to-end workflow, model evaluation, and deployed dashboard have been completed as a portfolio project. The repository documents the analysis and provides the interactive application for exploration.
+
+## 12. Dashboard Screenshots
+
+### Project Overview
+
+![Urban Mobility Demand Intelligence — project overview](Project%20overview.png)
+
+### Prediction Interface
+
+![Bike demand prediction interface](Prediction%20dashboard.png)
+
+### Prediction Result
+
+![Example hourly bike rental prediction](prediction%20results.png)
+
